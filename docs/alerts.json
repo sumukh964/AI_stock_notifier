@@ -1,6 +1,58 @@
 [
   {
     "type": "rise",
+    "date": "2026-12-24",
+    "time": "08:22",
+    "company": "Supreet Chemicals",
+    "confidence": "82",
+    "article_count": "1",
+    "pos_ratio": "100",
+    "reasoning": "Strong positive signal \u00b7 confidence 82%",
+    "top_headline": "Supreet Chemicals IPO booked 4.5x so far on Day 3; QIBs lead demand with over 10 times bids",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
+    "date": "2026-12-24",
+    "time": "08:22",
+    "company": "Nifty Auto",
+    "confidence": "96",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 96%",
+    "top_headline": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
+    "date": "2026-12-24",
+    "time": "08:22",
+    "company": "Coforge, Tech Mahindra",
+    "confidence": "97",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 97%",
+    "top_headline": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
+    "date": "2026-12-24",
+    "time": "08:22",
+    "company": "Mobikwik Systems",
+    "confidence": "97",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 97%",
+    "top_headline": "Momentum Stocks: Shalimar Paints, Sambhaav Media, One Mobikwik Systems down up to 11% on selling pressure",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "rise",
     "date": "2026-12-23",
     "time": "08:23",
     "company": "FirstCry",

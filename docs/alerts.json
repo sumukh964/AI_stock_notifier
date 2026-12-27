@@ -1,6 +1,58 @@
 [
   {
     "type": "fall",
+    "date": "2026-12-27",
+    "time": "08:17",
+    "company": "Bank Nifty",
+    "confidence": "89",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 89%",
+    "top_headline": "Technical View: Break below weekly low may put Nifty's 25,000 at risk next week despite VIX hitting 3-month low; 63,900 key for Bank Nifty upside",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
+    "date": "2026-12-27",
+    "time": "08:17",
+    "company": "VIX",
+    "confidence": "89",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 89%",
+    "top_headline": "Technical View: Break below weekly low may put Nifty's 25,000 at risk next week despite VIX hitting 3-month low; 63,900 key for Bank Nifty upside",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
+    "date": "2026-12-27",
+    "time": "08:17",
+    "company": "FII",
+    "confidence": "94",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 94%",
+    "top_headline": "Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
+    "date": "2026-12-27",
+    "time": "08:17",
+    "company": "Oracle, Nvidia",
+    "confidence": "95",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 95%",
+    "top_headline": "CoreWeave CDS spread widens 19 bps, snapping five-day decline; Oracle, Nvidia debt protection costs ease",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
     "date": "2026-12-26",
     "time": "08:14",
     "company": "Bank Nifty",

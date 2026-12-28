@@ -1,6 +1,58 @@
 [
   {
     "type": "fall",
+    "date": "2026-12-28",
+    "time": "09:25",
+    "company": "SpiceJet",
+    "confidence": "87",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 87%",
+    "top_headline": "SpiceJet shares hit 5% lower circuit as trading resumes; Ajay Singh rules out shutdown, eyes fresh funding",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "rise",
+    "date": "2026-12-28",
+    "time": "09:25",
+    "company": "Fujairah",
+    "confidence": "89",
+    "article_count": "1",
+    "pos_ratio": "100",
+    "reasoning": "Strong positive signal \u00b7 confidence 89%",
+    "top_headline": "Shalimar Paints shares hit 10% upper circuit as company says Fujairah plant may start by April 2027",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
+    "date": "2026-12-28",
+    "time": "09:25",
+    "company": "Dow",
+    "confidence": "95",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 95%",
+    "top_headline": "Nasdaq futures extend loss to over 1%, Dow, S&P 500 futures fall as US strikes Cuba, chip export worries weigh",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
+    "date": "2026-12-28",
+    "time": "09:25",
+    "company": "DLM",
+    "confidence": "96",
+    "article_count": "1",
+    "neg_ratio": "100",
+    "reasoning": "Strong negative signal \u00b7 confidence 96%",
+    "top_headline": "Cyient DLM shares crash 20% to hit lower circuit after guidance cut; analysts see further downside",
+    "top_source": "Moneycontrol",
+    "market_mood": "Neutral"
+  },
+  {
+    "type": "fall",
     "date": "2026-12-27",
     "time": "08:17",
     "company": "Bank Nifty",

@@ -1,5 +1,11 @@
 [
   {
+    "type": "no_signal",
+    "date": "2027-01-01",
+    "time": "09:22",
+    "market_mood": "Unknown"
+  },
+  {
     "type": "fall",
     "date": "2026-12-31",
     "time": "09:00",
